@@ -1,0 +1,5 @@
+model,test_auc
+FICO only,0.6015
+LendingClub grade only,0.6675
+Full model (no grade),0.6539
+Full model + grade,0.6843

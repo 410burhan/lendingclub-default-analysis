@@ -1,0 +1,34 @@
+feature,odds_ratio
+cat__purpose_small_business,1.634
+num__inq_last_6mths,1.177
+num__dti,1.152
+num__loan_amnt,1.142
+num__open_acc,1.109
+cat__purpose_medical,1.091
+cat__purpose_moving,1.084
+num__revol_util,1.023
+num__delinq_2yrs,1.009
+cat__purpose_renewable_energy,1.003
+cat__home_ownership_ANY,0.999
+cat__home_ownership_NONE,0.999
+cat__purpose_house,0.999
+cat__home_ownership_OTHER,0.998
+num__emp_years,0.993
+num__pub_rec,0.985
+cat__purpose_vacation,0.964
+cat__purpose_other,0.941
+num__total_acc,0.882
+cat__purpose_wedding,0.874
+cat__purpose_home_improvement,0.846
+cat__home_ownership_RENT,0.807
+cat__purpose_major_purchase,0.799
+num__annual_inc,0.765
+cat__purpose_debt_consolidation,0.761
+cat__purpose_car,0.749
+cat__verification_status_Verified,0.746
+cat__verification_status_Source Verified,0.745
+cat__home_ownership_OWN,0.721
+num__fico_avg,0.697
+cat__verification_status_Not Verified,0.653
+cat__home_ownership_MORTGAGE,0.626
+cat__purpose_credit_card,0.613
